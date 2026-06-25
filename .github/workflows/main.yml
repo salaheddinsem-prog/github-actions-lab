@@ -1,0 +1,12 @@
+name: Mon Premier Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Afficher un message
+        run: echo "Wa lkhedma lkhedma"
