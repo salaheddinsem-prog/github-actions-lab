@@ -12,3 +12,4 @@ jobs:
         run: |
           hostname
           ipconfig
+          date
