@@ -1,12 +1,14 @@
-name: Mon Premier Workflow
+name: Windows Test
 
 on:
   workflow_dispatch:
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
+  windows:
+    runs-on: windows-latest
 
     steps:
-      - name: Afficher un message
-        run: echo "Wa lkhedma lkhedma"
+      - name: Informations Windows
+        run: |
+          hostname
+          ipconfig
